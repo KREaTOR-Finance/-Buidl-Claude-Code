@@ -1,0 +1,27 @@
+{
+  "name": "buidl-claude-code",
+  "description": "Complete collection of battle-tested Claude Code configs - agents, skills, hooks, commands, and rules for productive AI-assisted development",
+  "author": {
+    "name": "Kreation Studios",
+    "url": "https://github.com/KREaTOR-Finance"
+  },
+  "homepage": "https://github.com/KREaTOR-Finance/buidl-claude-code",
+  "repository": "https://github.com/KREaTOR-Finance/buidl-claude-code",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "agents",
+    "skills",
+    "hooks",
+    "commands",
+    "rules",
+    "tdd",
+    "code-review",
+    "security",
+    "workflow",
+    "automation",
+    "best-practices"
+  ],
+  "commands": "./commands",
+  "skills": "./skills"
+}
